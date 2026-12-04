@@ -1,6 +1,12 @@
 [build]
   publish = "dist/andresjosehr-portfolio/browser"
   command = "npm run build"
+# Send the old Netlify address to the custom domain (must come before the SPA fallback)
+[[redirects]]
+  from = "https://iheb-el-ech.netlify.app/*"
+  to = "https://iheb.tunivance.com/:splat"
+  status = 301
+  force = true
 [[redirects]]
   from = "/*"
   to = "/index.html"

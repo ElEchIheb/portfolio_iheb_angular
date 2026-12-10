@@ -1,8 +1,8 @@
 {
-  "name": "andresjosehr-portfolio",
-  "short_name": "andresjosehr-portfolio",
-  "theme_color": "#1976d2",
-  "background_color": "#fafafa",
+  "name": "Iheb El Ech – Full-Stack, AI & DevSecOps Engineer",
+  "short_name": "Iheb El Ech",
+  "theme_color": "#0a192f",
+  "background_color": "#0a192f",
   "display": "standalone",
   "scope": "./",
   "start_url": "./",

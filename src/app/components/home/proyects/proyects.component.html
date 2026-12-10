@@ -6,10 +6,10 @@
         <div class="project-visual"><span>{{ ('0' + (i + 1)).slice(-2) }}</span><i class="fas fa-code" aria-hidden="true"></i></div>
         <div class="project-content"><p class="project-eyebrow">{{ project.Eyebrow }}</p><h4>{{ project.Title }}</h4><p class="project-description">{{ project.Description }}</p><button class="project-details" type="button" (click)="openDetails(project)">{{ "FeatureProjects.Details" | translate }} <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
           <ul class="project-tags"><li *ngFor="let technology of project.Technologies">{{ technology }}</li></ul>
-          <div class="project-links"><a *ngFor="let link of project.ghLinks" [href]="link.url" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>{{ link.label }}</a></div>
+          <div class="project-links"><a *ngFor="let link of project.ghLinks" [href]="link.url" target="_blank" rel="noopener noreferrer"><i [class]="link.icon || 'fab fa-github'" aria-hidden="true"></i>{{ link.label }}</a></div>
         </div>
       </article>
     </div>
   </div></div>
 </section>
-<div *ngIf="selectedProject" class="project-modal" (click)="closeDetails()" role="dialog" aria-modal="true"><article (click)="$event.stopPropagation()"><button type="button" (click)="closeDetails()" aria-label="Close project details">×</button><p class="project-eyebrow">{{ selectedProject.Eyebrow }}</p><h3>{{ selectedProject.Title }}</h3><p>{{ selectedProject.Description }}</p><ul class="project-tags"><li *ngFor="let technology of selectedProject.Technologies">{{ technology }}</li></ul><div class="project-links"><a *ngFor="let link of selectedProject.ghLinks" [href]="link.url" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>{{ link.label }}</a></div></article></div>
+<div *ngIf="selectedProject" class="project-modal" (click)="closeDetails()" role="dialog" aria-modal="true"><article (click)="$event.stopPropagation()"><button type="button" (click)="closeDetails()" aria-label="Close project details">×</button><p class="project-eyebrow">{{ selectedProject.Eyebrow }}</p><h3>{{ selectedProject.Title }}</h3><p>{{ selectedProject.Description }}</p><ul class="project-tags"><li *ngFor="let technology of selectedProject.Technologies">{{ technology }}</li></ul><div class="project-links"><a *ngFor="let link of selectedProject.ghLinks" [href]="link.url" target="_blank" rel="noopener noreferrer"><i [class]="link.icon || 'fab fa-github'" aria-hidden="true"></i>{{ link.label }}</a></div></article></div>

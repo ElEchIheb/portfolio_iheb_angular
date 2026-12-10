@@ -1,6 +1,6 @@
 import { Component, OnInit, OnDestroy } from '@angular/core';
 import Lenis from 'lenis';
-import { Title, Meta } from '@angular/platform-browser';
+import { Title } from '@angular/platform-browser';
 import { TranslateService } from '@ngx-translate/core';
 import {LanguageService} from "src/app/services/language/language.service"
 import { Location } from '@angular/common';
@@ -21,7 +21,6 @@ export class AppComponent implements OnInit, OnDestroy{
 
   constructor(
     private titleService: Title,
-    private metaService: Meta,
     private translateService: TranslateService,
     private location: Location,
     private languageService: LanguageService,
@@ -33,12 +32,8 @@ export class AppComponent implements OnInit, OnDestroy{
 
     this.languageService.initLanguage()
 
-    this.titleService.setTitle( "Iheb El Ech | Full Stack Developer" );
-
-    this.metaService.addTags([
-      {name: 'keywords', content: 'Frontend, software, developer'},
-      {name: 'description', content: 'Iheb El Ech Full Stack Developer'},
-    ]);
+    // Keep in sync with <title> in src/index.html (the description lives there too).
+    this.titleService.setTitle('Iheb El Ech – Full-Stack, AI & DevSecOps Engineer | Tunisia');
 
     // Inicializar partículas globales después de un breve delay
     setTimeout(() => {

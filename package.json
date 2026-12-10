@@ -5,6 +5,7 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build --configuration production",
+    "postbuild": "node scripts/seo-build.mjs",
     "build-portfolio": "ng build --configuration production",
     "build:prod": "ng build --configuration production --base-href https://iheb.tunivance.com/",
     "postbuild:prod": "cp .nojekyll dist/andresjosehr-portfolio/browser/ && cp CNAME dist/andresjosehr-portfolio/browser/",
